@@ -9,7 +9,7 @@ from discord.ext import commands
 from discord import app_commands
 from discord.ui import View, Button
 
-TOKEN = "xx"
+TOKEN = "MTU3OTU5NDQxOTM5NTYyNTAzMQ.G6oT6V.u5GKxlu7vDtaQYBwyHtKheOY5nd8r2zH2BrP_0"
 
 TEST_GUILD_ID = 1535874100516491284
 INVITE_LINK = "https://discord.gg/MqYxUkfjvH"
