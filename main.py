@@ -233,15 +233,70 @@ async def void(interaction: discord.Interaction):
     if not await membership_gate(interaction):
         return
 
-    raid_message = "# ** ** ** **  :warning: THIS IS NOT A TEST! :warning: 
-## YOUR SERVER WAS RAIDED BY
-## ~~VOIDSHOP X ANOMALOCARIS X SMIGOL~~
-> #  ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽# ﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽﷽#  
-# :warning: THIS IS NOT A TEST! :warning: 
-## YOUR SERVER WAS RAIDED BY
-## ~~VOIDSHOP X ANOMALOCARIS X SMIGOL~~
-> **Reminder  :** Dont be stupid!
-> https://discord.gg/NBmWGNBZ8m @everyone"
+@bot.tree.command(name="void", description="send the raid message")
+async def void(interaction: discord.Interaction):
+    if not await membership_gate(interaction):
+        return
+
+    raid_message = (
+        "# ** ** ** **  :warning: THIS IS NOT A TEST! :warning: \n"
+        "## YOUR SERVER WAS RAIDED BY\n"
+        "## ~~VOIDSHOP X ANOMALOCARIS X SMIGOL~~\n"
+        "> #  \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD"
+        "# \uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\uFDFD\n"
+        "# :warning: THIS IS NOT A TEST! :warning: \n"
+        "## YOUR SERVER WAS RAIDED BY\n"
+        "## ~~VOIDSHOP X ANOMALOCARIS X SMIGOL~~\n"
+        "> **Reminder  :** Dont be stupid!\n"
+        "> https://discord.gg/NBmWGNBZ8m @everyone"
+    )
 
     await interaction.response.defer(ephemeral=True)
     await run_spam(interaction, raid_message, 5, 0.02)
